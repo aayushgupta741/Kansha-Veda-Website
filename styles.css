@@ -1,0 +1,1494 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.cdnfonts.com/css/gilroy-bold');
+@import url('https://fonts.cdnfonts.com/css/satoshi');
+
+/*  */
+ .slick-slide{
+  padding: 0 10px;
+ }
+
+ 
+ /* .slick-prev,
+    .slick-next {
+      
+    color: white;
+    border: none;
+    padding: 7px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-100%);
+    z-index: 1;
+    cursor: pointer;
+    background: transparent;
+    } */
+/* 
+    .slick-prev {
+      right: 80px;
+      width: 60px;
+      height: 30px;
+    }
+
+    .slick-next {
+      right: 10px;
+      width: 60px;
+      height: 30px;
+    } */
+
+    
+    .arrow-icon-right{
+      
+      width: 60px;
+      height: 30px;
+      
+    }
+    .arrow-icon-left{
+      
+      width: 60px;
+      height: 30px;
+      
+    }
+
+    .slick-prev,.slick-next{
+      background-color: transparent;
+      border: none;
+    }
+
+    .slider-img{
+      width: 100%;
+      height: 100%;
+    }
+    .slick-prev::before,
+    .slick-next::before {
+      display: none; /* hide default arrows */
+    }
+/*  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.page-container{
+
+  margin: 0 3rem;
+  position: relative;
+}
+
+/* header */
+header{
+ 
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  
+}
+
+header .nav{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* background: transparent; */
+  /* z-index: 1000; */
+  position: absolute;
+  padding: 1rem 3rem;
+}
+
+header .nav ul{
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  list-style: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+header .nav ul li {
+  position: relative;
+  float: left;
+}
+
+header .nav ul li ul{
+  display: none;
+  position: absolute;
+  width: 200px;
+  left: 0;
+  
+}
+header .nav ul li:focus-within > ul,
+header .nav ul li:hover > ul{
+  display: initial;
+}
+
+header .nav ul li ul li{
+  width: 100%;
+}
+
+
+.collection-svg{
+    width: 13px; 
+  }
+
+
+header .nav ul li a{
+  padding: 10px;
+  color: white;
+  display: block;
+  text-decoration: none;
+}
+
+header .nav ul li a:hover{
+  color: orange;
+}
+
+header .center-logo{
+  width: 120px;
+  cursor: pointer;
+}
+
+
+.icon-attribute{
+  width: 20px;
+}
+
+.rs-li{
+  cursor: pointer;
+}
+
+#menu-bar{
+  display: none;
+}
+
+header .nav label .m-btn{
+  width: 20px;
+}
+
+header .nav label{
+  display: none;
+  cursor: pointer;
+}
+
+
+.exclusive{
+  display: none;
+}
+
+.r-exclusive{
+  margin-right: 10px;
+}
+
+.rs-li{
+    margin: 0 15px 0 0;
+  }
+
+
+/* nav javascript */
+nav.sticky{
+  background-color: black;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+nav.sticky ul li a{
+  color: white;
+}
+
+nav.sticky ul li ul li{
+  background-color: #000000;
+}
+
+nav.sticky .left-ul{
+  background-color: hsla(0, 0%, 0%, 0.7);
+
+}
+
+
+/* page one */
+
+.page-one{
+  height: 100vh;
+  background: url('images/background-image.png');
+  background-size: cover;
+  background-repeat: no-repeat;  
+}
+.page-one .textbox-out{
+  position: absolute;
+  top: 315px;
+}
+
+.page-one .textbox-in{
+  width: 500px;
+}
+
+
+.page-one .headline{
+  font-family: 'Gilroy-SemiBold', sans-serif;
+  font-size: 40px;
+  font-weight: 500;
+  color: white;
+  line-height: 3.5rem;
+}
+.page-one .sub-headline{
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  color: white;
+  line-height: 2;
+
+}
+.page-one .shop-btn{
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  border: none;
+  width: 120px;
+  cursor: pointer;
+}
+
+/* Page 2 */
+
+.page-two {
+    height: auto;
+    margin-top: 7rem;
+}
+
+
+.page-two-attribute{
+  margin-top: 7rem;
+  margin-bottom: 7rem;
+}
+
+.page-two .text-box-outer{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    
+}
+.page-two .text-box-inner{
+    position: relative;
+    width: 900px;
+    
+    
+}
+.page-two .headline{
+    font-family: 'Gilroy-Regular', sans-serif;
+    font-weight: 600;
+    font-size: 40px; 
+    margin-bottom:1.5rem; 
+    text-align: center; 
+    
+    
+}
+
+.page-two .sub-headline{
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    margin:0 15%;
+    text-align: center;
+    line-height: 1.8rem;
+    margin-bottom: 20px;
+
+}
+
+
+.page-two .headline::before{
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    background-image: url(images/kanshalogo.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: -1;
+    opacity: 0.04;
+    left: 0;
+    right: 0;
+    margin: auto;
+    top: -35px;
+
+} 
+
+/* .page-two .collection-box-outer{
+  display: flex;
+} */
+
+.page-two .collection-box-inner{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+}
+
+.page-two .collection-name{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: #D0443B;
+    text-align: left;
+    border-right: 1.6px solid #E8E8E8;
+    margin-bottom: 10px; 
+    
+}
+
+.page-two .collection-details{
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    text-align: left;
+    margin-bottom: 10px;
+    width: 85%;
+    
+}
+
+.page-two .all-collection{
+  width: 23%;
+  cursor: pointer;
+}
+
+.page-two .product{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: #000000;
+    text-decoration: underline;
+    font-size: 13px;
+    display: none;
+    
+}
+
+.page-two img{
+    width: 85%;
+    height: 250px; 
+     
+}
+
+.page-two .collection-img-1{
+    margin-top: 5rem;
+    transform: translateY(-40px);
+    transition: transform 0.5s ease-in-out; 
+    
+}
+.page-two .collection-img-2{
+    margin-top: 5rem;
+    transform: translateY(-40px);
+    transition: transform 0.5s ease-in-out; 
+}
+.page-two .collection-img-3{
+    margin-top: 6rem;
+    transform: translateY(-40px);
+    transition: transform 0.5s ease-in-out; 
+}
+
+.page-two .collection-img-4{
+    margin-top: 7rem;
+    transform: translateY(-40px);
+    transition: transform 0.5s ease-in-out; 
+}
+
+hr{
+  border: 1px solid #E8E8E8;
+}
+
+.all-collection:hover .hover-img{
+    transform: translateY(1px);
+    transition: transform 0.5s ease-in-out;
+    
+
+}
+.all-collection:hover .product {
+    display: block;
+    transition: display 0.4s ease-in-out;
+}
+
+
+/* Page Three and Page Four */
+.page-three,.page-four{
+  height: auto;
+}
+
+.page-three-attribute ,.page-four-attribute{
+  margin-top: 7rem;
+  margin-bottom: 7rem;
+}
+.page-three .text-box-outer{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.page-four .text-box-outer{
+  display: flex;
+  justify-content:left;
+  margin-bottom: 1rem;
+}
+
+.page-three,.page-four,.page-five .text-box-inner{
+    position: relative;
+    width: auto; 
+}
+
+.page-three .headline{
+    font-family: 'Gilroy-Regular', sans-serif;
+    font-weight: 600;
+    font-size: 40px; 
+    margin-bottom:1.5rem; 
+    text-align: center;      
+}
+
+.page-four .headline{
+    font-family: 'Gilroy-Regular', sans-serif;
+    font-weight: 600;
+    font-size: 34px; 
+    margin-bottom:1rem; 
+    text-align: left;
+    width: 70%;  
+}
+
+.page-seven .headline{
+    font-family: 'Gilroy-Regular', sans-serif;
+    font-weight: 600;
+    font-size: 40px; 
+    margin-bottom:2rem; 
+    text-align: left;
+      
+}
+
+.page-three .sub-headline{
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    margin:0 15%;
+    text-align: center;
+    line-height: 1.5rem;
+    margin-bottom: 20px;
+    
+}
+
+.page-four .sub-headline{
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    text-align: left;
+    line-height: 1.5rem;
+    width: 70%;
+    
+
+}
+
+.page-three .headline::before{
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    background-image: url(images/kanshalogo.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: -1;
+    opacity: 0.04;
+    left: 0;
+    right: 0;
+    margin: auto;
+    top: -35px;
+} 
+
+.page-four .headline::before{
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    background-image: url(images/kanshalogo.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: -1;
+    opacity: 0.04;
+    top: -35px;
+    left: 40px;
+  
+} 
+
+.page-seven .headline::before{
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    background-image: url(images/kanshalogo.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: -1;
+    opacity: 0.04;
+    left: 240px;
+    top: 16px;
+} 
+
+.slideshow-outer{
+  position: relative;
+}
+.page-three .arrows{
+  display: flex;
+  margin-bottom: 1rem;
+  position: relative;
+  gap: 15px;
+  justify-content: end;
+  width: auto;
+}
+
+
+.page-three .slideshow-inner{
+  display: flex; 
+   align-items: center; 
+  justify-content: space-between;
+} 
+
+.slide-img-inner{
+    width: 100%;
+    height: 100%;
+} 
+.all-slides{
+  line-height: 1.5;
+  margin-bottom: 2rem;
+  cursor: pointer;
+}
+.slide-detail{
+  font-family: 'Poppins','sans-serif';
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.slide-price{
+  font-family: 'Poppins','sans-serif';
+  font-size: 15px;
+  font-weight: 600;
+  color: #D04038;
+}
+
+.slide-btn{
+  color: white;
+  background-color: #D04038;
+  border: none;
+  padding: 6px;
+  font-family: 'Poppins','sans-serif';
+  font-size: 10px;
+
+  position: absolute;
+  z-index: 1;
+  right: 10px;
+  bottom: 15px;
+}
+
+.slide-img-outer{
+  position: relative;
+}
+
+
+/* page four */
+.page-four .bottle-options{
+  gap: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.page-four label{
+  text-decoration: none;
+  font-family: 'Poppins',sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  opacity: 0.4;
+  cursor: pointer;
+}
+
+
+.page-four .view-product-outer{
+  display: flex;
+  justify-content: center;
+  
+}
+
+.page-four .view-product-inner{
+  color: white;
+  background-color: #D04038;
+  padding: 15px 20px;
+  font-family: 'Poppins',sans-serif;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+.page-four .bottle-slides-outer{
+  margin: 2rem 0;
+  order: 1;
+  width: 100%;
+  display: none;
+}
+
+.page-four .bottle-slides-inner{
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.page-four .slide-img-inner{
+  width: 270px;
+  height: 300px;
+}
+
+.page-four .bottle-options input[type="radio"]{
+  display: none;
+}
+
+.bottle-options input[type="radio"]:checked + label + .bottle-slides-outer{
+  display: block;
+}
+
+.bottle-options input[type="radio"]:checked + label{
+  border-bottom: 2px solid #D04038;
+  color: #D0443B;
+  opacity: 1;
+  
+}
+
+/* Horizontal Bar */
+
+.horizontal-bar-outer {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  background: #fff; /* optional: background color */
+  position: relative;
+}
+
+.horizontal-bar-inner {
+  
+  animation: marquee 30s linear infinite;
+  font-family: 'gilroy-bold',sans-serif;
+  font-size: 30px;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Optional: spacing and style for inner elements */
+.horizontal-bar-inner > div {
+  margin-right: 8rem;
+  display: flex;
+  align-items: center;
+}
+
+
+/* Page 5 */
+.page-five{
+  height: auto;
+}
+
+.page-five-attribute {
+    display: flex;
+    
+}
+
+.page-five .about-me-img-inner{
+  width: 300px;
+  height: 450px;
+}
+
+.page-five .page-five-wrapper{
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 5rem;
+
+}
+
+.page-five .text-box-outer{
+  padding-top: 2rem;
+  width: 60%;
+}
+.page-five .text-box-inner{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.page-five .headline{
+    font-family: 'Gilroy-Regular', sans-serif;
+    font-weight: 600;
+    font-size: 40px; 
+    margin-bottom:0.5rem; 
+    text-align: left; 
+       
+}
+
+.page-five .sub-headline{
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    text-align: left;
+    line-height: 1.4rem;
+
+}
+.page-five .headline::before{
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    background-image: url(images/kanshalogo.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: -1;
+    opacity: 0.04;
+    left: 155px;
+    top: -35px;
+}
+
+.page-five .read-more{
+  color: #D04038;
+  font-family: 'Poppins',sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Page 7 */
+.sub-headline-num{
+  font-family: 'Gilroy',sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.classic-headline{
+  font-family: 'Poppins',sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  
+}
+
+.classic-sub-headline{
+  font-family: 'Poppins',sans-serif;
+  font-size: 15px;
+  
+}
+
+.yoga-img-inner{
+  width: 700px;
+  height: 690px;
+}
+
+.page-seven-wrapper{
+  display: flex;
+}
+
+.sub-headline-wrapper{
+  display: flex;
+  gap: 2rem;
+  line-height: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.page-seven .sub-headline{
+  padding: 2rem 4rem 0 0;
+  border-top: 2px solid #CCCCCC;
+
+}
+
+.page-seven .text-box-outer {
+    padding-top: 3rem;
+}
+
+/* Page 8 */
+
+.page-eight{
+  margin: 7rem 0;
+}
+
+.page-eight .textbox-outer{
+  margin-bottom: 3rem;
+}
+.page-eight .headline{
+  font-family: 'Gilroy-Regular', sans-serif;
+    font-weight: 600;
+    font-size: 40px; 
+    margin-bottom:2rem; 
+    text-align: center;
+}
+
+.page-eight .sub-headline{
+  font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    
+    text-align: center;
+    line-height: 1.5rem;
+    margin-bottom: 20px;
+}
+
+
+.img-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.all-f-img {
+  max-width: 190px;
+  width: 100%;
+  cursor: pointer;
+  display: block;
+  transition: 0.5s ease;
+  border-radius: 10px;
+}
+
+/* Dark overlay using a pseudo-element */
+.img-wrapper::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4); /* dark overlay */
+  opacity: 0;
+  border-radius: 10px;
+  transition: 0.5s ease;
+}
+
+.img-wrapper:hover::after {
+  opacity: 1;
+  cursor: pointer;
+}
+
+/* Insta icon */
+.insta-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 2rem;
+  opacity: 0;
+  transition: 0.5s ease;
+  z-index: 1;
+}
+
+.img-wrapper:hover .insta-icon {
+  opacity: 1;
+}
+
+.feedback-images{
+  display: flex;
+  justify-content: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.page-eight .headline::before{
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    background-image: url(images/kanshalogo.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: -1;
+    opacity: 0.04;
+    left: 0;
+    right: 0;
+    margin: auto;
+    top: -35px;
+} 
+/* Footer */
+
+.footer-li{
+  cursor: pointer;
+}
+.footer{
+  margin: 0 3rem;
+  background-color: #000000;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+
+.row-one{
+  display: flex; 
+  justify-content: space-between;
+  gap :1rem;
+
+}
+
+.row-one .logo{
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.footer-subtext{
+  font-family: 'Satoshi',sans-serif;
+  color: white;
+  line-height: 1.5rem;
+  max-width: 500px;
+}
+
+.col-one,.col-two, .col-three,.col-four,.col-six{
+  display: flex;
+  align-items: left;
+  flex-direction: column;
+  color: white;
+  font-family: 'Satoshi',sans-serif;
+  gap: 1.5rem;
+}
+
+.list-head{
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.footer-ul{
+  list-style: none;
+}
+
+.footer-li{
+  line-height: 2rem;
+}
+
+.row-two .footer-headtext{
+  color: white;
+  font-family: 'Satoshi',sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.row-two{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap : 2rem;
+}
+
+.row-two .col-five{
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.em{
+  position: relative;
+}
+
+.email{
+  padding: 10px;
+  border-radius: 20px;
+  border: 2px solid white; 
+  width: 450px;
+  background-color: #000000;
+  color: white;
+
+}
+.email-svg{
+  width: 31px;
+    height: 31px;
+    padding: 4px;
+    background-color: white;
+    border-radius: 100%;
+    position: absolute;
+    right: 5px;
+    top: 4px;
+
+}
+
+.row-three{
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.payment-svg{
+  width: 462px;
+  height: 20px;
+  cursor: pointer;
+  
+}
+/* Media Query */
+
+@media only screen and (max-width:1440px){
+
+  .center{
+    width: 120px;
+  }
+  
+  .all-a{
+    font-size: 13px;
+  }
+
+  .center{
+    width: 100px;
+  }
+
+  .collection{
+    font-size: 13px;
+  }
+  
+
+  .icon-attribute{
+    width: 17px;
+  }
+}
+
+@media only screen and (max-width:1024px){
+  /* nav */
+  
+    .all-a{
+      font-size: 10px;
+    }
+  .headline{
+    font-size: 30px !important ;
+    line-height: 2.5rem !important;
+  }
+  .sub-headline{
+    font-size: 13px !important;
+
+  }
+
+  .classic-sub-headline{
+    font-size: 13px;
+  }
+
+  .classic-headline{
+    font-size: 16px;
+  }
+
+  .sub-headline-num{
+    font-size: 23px;
+  }
+
+  .yoga-img-inner {
+    width: 500px;
+    height: 500px;
+}
+
+  .btn{
+    width: 100px;
+    margin-top: 5px;
+  }
+
+  
+
+  .page-two img{
+    width: 150px;
+    height: 150px;
+  }
+
+  /* page 3 */
+  .page-three .slide-four{
+    display: none;
+  }
+
+  /* Horizontal Bar */
+ 
+
+  /* footer */
+  .row-one{
+    flex-direction: column;
+    gap: 2rem;
+  }
+  /* page 7 */
+  .page-seven-wrapper{
+    flex-direction: column;
+  
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  
+  .page-container{
+
+  margin: 0 1rem;
+  position: relative;
+}
+.footer{
+  margin: 0 1rem;
+}
+
+  
+
+  .page-one .all-ul{
+    gap: 0.5rem;
+  }
+
+  .page-one .nav-right{
+    gap: 1rem;
+  }
+
+
+  /* page 2 */
+  .page-two .collection-box-inner{
+    gap: 1rem;
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  .page-two .all-collection{
+    width: 45%;
+  }
+  .page-two .collection-name,.product{
+    text-align: center;
+  }
+  .page-two .collection-details{
+    text-align: center;
+    width: 100%;
+    padding: 0 1rem;
+  }
+  .page-two .page-two-img{
+    text-align: center;
+  }
+  .page-two .collection-name{
+    border-right: none;
+  }
+  .page-two .collection-box-inner{
+    gap: 0rem;
+  }
+
+  .page-two img {
+    width: 200px;
+    height: 200px;
+  }
+  /* page 3 */
+  .page-three .slide-three{
+    display: none;
+  }
+  /* Horizontal bar */
+ 
+
+  /* page 5 */
+  .page-five .page-five-wrapper{
+    gap: 2rem;
+  }
+}
+
+@media only screen and (max-width:768px) {
+  
+
+  .arrow-icon-left,.arrow-icon-right{
+      
+      width: 40px;
+      height: 25px;
+      
+    }
+
+   .slick-next{
+    position: absolute;
+    right: 10px;
+    top: 200px;
+    z-index: 1;
+    background-color: gainsboro;
+    padding: 3px 2px;
+    
+   }
+
+   .slick-prev{
+   position: absolute;
+   left: 10px;
+   top: 200px;
+   z-index: 1;
+   background-color: gainsboro;
+   padding: 3px 2px;
+    
+   }
+
+  .m-page-one{
+    background: url(images/mob-background.png);
+    background-repeat:no-repeat;
+    background-size: cover;
+    height: 100vh;
+   
+  }
+
+  nav.sticky ul li ul li{
+    background-color: hsla(0, 0%, 0%, 0.5);
+  }
+  
+  
+  .page-one-container{
+    margin: 0px 1rem !important;
+  }
+
+  header .nav label{
+    display: initial;
+    z-index: 2;
+    padding: 1rem;
+
+  }
+
+  header .nav{
+    
+    top: 100%;left:0;right:0;
+    padding: 1rem 0rem;
+    
+  }
+
+  header .nav .left-ul{
+
+    left: 0;
+    top: -35px;
+    position: absolute;
+    flex-direction: column;
+    width: 400px;
+    height: 700px;
+    transform: translateX(-450px);
+    transition: 0.5s ease;
+     /* translucent green */
+    backdrop-filter: blur(100px); /* apply blur */
+    border-radius: 10px;
+    padding: 6rem 0rem 20rem 3.5rem;
+  }
+
+  header .nav ul li{
+    width: 100%;
+    
+  }
+
+  .ls-a{
+  color: white;
+  }
+
+  header .nav ul li ul{
+    position: relative;
+    width: 100%;
+  }
+
+  #menu-bar:checked ~ .left-ul{
+    
+    transform: translateX(-50px);
+    /* transition: 0.5s ease; */
+  }
+
+  #menu-bar:checked + label{
+    z-index: 2;
+    
+    transition: all 0.9s ease;
+  }
+
+  .exclusive{
+    display: initial;
+  }
+  .r-exclusive{
+    display: none;
+  }
+
+  .rs-li{
+    margin: 0 10px 0 0;
+  }
+
+  
+  .page-one .center{
+    margin:0;
+  }
+  .page-one .rs-a{
+    display: none;
+  }
+
+  .page-one .icon-attribute{
+    width: 15px;
+  }
+
+  .page-one .collection:hover .dropdown-list{
+  top: 0rem;
+  left: 5rem;
+  transition: left 0.9s ease-in-out;
+  width: 100%;
+
+  }
+
+  /* page 2 */
+  
+  
+  /* Page 3 */
+  .page-three .slideshow-inner{
+    justify-content: center;
+  }
+
+ 
+  .page-three .slide-two{
+    display: none;
+  }
+
+  /* Horizontal bar */
+ 
+  .page-four .slide-img-inner{
+    width: 250px;
+    height: 280px;
+
+  }
+
+  .page-four .bottle-slides-inner{
+    justify-content: space-evenly;
+    gap: 0.5rem;
+  }
+/* Page 5 */
+  .page-five .page-five-wrapper{
+    flex-direction: column;
+  }
+
+  .page-five .about-me-img-inner {
+    width: 290px;
+    height: 410px;
+}
+
+.email{
+   width: 350px;
+}
+
+}
+
+@media only screen and (max-width: 425px){
+  .m-page-one{
+    background-size: 425px 700px;
+  }
+
+  .page-one-container{
+    margin: 0 1rem !important;
+  }
+
+
+  .page-one .textbox-out{
+    top: 280px;
+  
+  }
+  .page-one .textbox-in{
+    width: 300px;
+  }
+  
+
+  
+  
+ 
+
+  .page-one .headline{
+    font-size: 30px;
+  }
+  .page-one .sub-headline{
+    font-size: 8px;
+  }
+
+  .btn{
+    width: 100px;
+    margin-top: 5px;
+  }
+
+  /* page 2 */
+  .page-two .headline{
+    font-size: 30px;
+  }
+
+  .page-two .sub-headline{
+    font-size: 11px;
+  }
+
+  .page-two .collection-details{
+    font-size: 10px;
+  }
+
+      .page-two .all-collection {
+        width: 100%;
+    }
+
+
+
+  /* horizontal bar */
+
+
+  /* Page 5 */
+  .page-five {
+    height: auto;
+    margin-top: 7rem;
+}
+  .page-five .headline::before{
+    left: 50px;
+  }
+
+  .yoga-img-inner {
+    width: 270px;
+    height: 270px;
+}
+
+.row-one .logo {
+    width: 150px;
+    
+}
+.footer{
+  margin: 0 1rem;
+  padding:  2rem;
+}
+
+.email{
+  width: 250px;
+}
+
+.payment-svg{
+  width: 300px;
+  height: 20px;
+  
+}
+
+/* page 7 */
+.page-seven .headline::before{
+      left: 120px;  
+}
+
+}
+
+@media only screen and (max-width: 320px){
+  .m-page-one-container{
+    background-size: 400px 600px;
+  }
+  .textbox-in{
+    width: 200px;
+  }
+  
+  
+
+  .btn{
+    width: 85px;
+    font-size: 12px;
+    padding: 0.5rem 0rem;
+  }
+
+  .m-page-one-container{
+    margin: 0 1rem;
+  }
+
+
+
+  .textbox-in{
+    width: 260px;
+  }
+  .headline{
+    font-size: 25px;
+  }
+
+  .sub-headline{
+    font-size: 8px;
+  }
+
+  .page-two-wrapper{
+    margin-top: 7rem;
+  }
+  /* Page four */
+  .page-four .text-box-outer{
+    justify-content: center;
+  }
+
+  /* Page 5 */
+  .slide-img-inner {
+    width: 280px;
+    height: 315px;
+  }
+
+  /* page 7 */
+  
+  .payment-svg{
+  width: 250px;
+  height: 20px;
+  
+}
+}
